@@ -1,0 +1,5 @@
+{
+  "name": "多维动态导图笔记v1",
+  "description": "A local-first dynamic graph visualizer. Organize files and notes as interactive nodes with physics-based connections. Supports Word, PDF, Excel, and Markdown.",
+  "requestFramePermissions": []
+}
